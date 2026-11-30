@@ -82,7 +82,7 @@ config = "0.15"
 num_cpus = "1.17"
 
 # Security
-jsonwebtoken = "11.1"
+jsonwebtoken = "12.0"
 argon2 = "0.6"
 sha2 = "0.11"
 
